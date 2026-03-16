@@ -1,0 +1,187 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# BioSpec Pipeline .gitignore
+#
+# This file specifies which files should NOT be committed to version control.
+# Never commit secrets, credentials, or generated files!
+# ═══════════════════════════════════════════════════════════════════════════
+
+# ───────────────────────────────────────────────────────────────────────────
+# Environment & Secrets (CRITICAL - NEVER COMMIT)
+# ───────────────────────────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets.json
+credentials.json
+api_keys.txt
+
+# ───────────────────────────────────────────────────────────────────────────
+# Python Virtual Environments
+# ───────────────────────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ───────────────────────────────────────────────────────────────────────────
+# Python Cache & Compiled Files
+# ───────────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.c
+*.cpp
+*.o
+*.a
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.hypothesis/
+
+# ───────────────────────────────────────────────────────────────────────────
+# Generated Data Files (from pipeline)
+# ───────────────────────────────────────────────────────────────────────────
+train.jsonl
+val.jsonl
+test.jsonl
+ft_job_id.txt
+*.jsonl
+*.csv
+
+# ───────────────────────────────────────────────────────────────────────────
+# IDE & Editor Files
+# ───────────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+.vim/
+.emacs.d/
+.editorconfig
+*.iml
+.gradle/
+.nb-gradle/
+
+# ───────────────────────────────────────────────────────────────────────────
+# Jupyter Notebook
+# ───────────────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+.ipynb_checkpoints/*
+Untitled*.ipynb
+
+# ───────────────────────────────────────────────────────────────────────────
+# Operating System Files
+# ───────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.lnk
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# ───────────────────────────────────────────────────────────────────────────
+# Temporary & Backup Files
+# ───────────────────────────────────────────────────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+.~*
+.#*
+
+# ───────────────────────────────────────────────────────────────────────────
+# Logs & Output Files
+# ───────────────────────────────────────────────────────────────────────────
+*.log
+logs/
+*.out
+output/
+results/
+*.pid
+
+# ───────────────────────────────────────────────────────────────────────────
+# Database Files
+# ───────────────────────────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+*.pkl
+*.pickle
+
+# ───────────────────────────────────────────────────────────────────────────
+# Package Management
+# ───────────────────────────────────────────────────────────────────────────
+poetry.lock
+Pipfile.lock
+.pdm.toml
+*.lock
+
+# ───────────────────────────────────────────────────────────────────────────
+# OS/Environment specific
+# ───────────────────────────────────────────────────────────────────────────
+.vscode-server/
+.devcontainer/
+.envrc
+.direnv/
+
+# ───────────────────────────────────────────────────────────────────────────
+# Documentation builds
+# ───────────────────────────────────────────────────────────────────────────
+docs/_build/
+site/
+
+# ───────────────────────────────────────────────────────────────────────────
+# CI/CD
+# ───────────────────────────────────────────────────────────────────────────
+.github/workflows/secrets.yml
+.gitlab-ci.local.yml
+.circleci/config.local.yml
+
+# ───────────────────────────────────────────────────────────────────────────
+# Local overrides (keep these patterns at end for priority)
+# ───────────────────────────────────────────────────────────────────────────
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+local/
+scratch/
